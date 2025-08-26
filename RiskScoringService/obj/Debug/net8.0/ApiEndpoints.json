@@ -1,0 +1,81 @@
+[
+  {
+    "ContainingType": "RiskScoringService.Controllers.RiskScoreController",
+    "Method": "GetAll",
+    "RelativePath": "api/RiskScore",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RiskScoringService.Controllers.RiskScoreController",
+    "Method": "Create",
+    "RelativePath": "api/RiskScore",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "score",
+        "Type": "RiskScoringService.Models.RiskScore",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RiskScoringService.Controllers.RiskScoreController",
+    "Method": "Get",
+    "RelativePath": "api/RiskScore/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RiskScoringService.Controllers.RiskScoreController",
+    "Method": "Update",
+    "RelativePath": "api/RiskScore/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "score",
+        "Type": "RiskScoringService.Models.RiskScore",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RiskScoringService.Controllers.RiskScoreController",
+    "Method": "Delete",
+    "RelativePath": "api/RiskScore/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

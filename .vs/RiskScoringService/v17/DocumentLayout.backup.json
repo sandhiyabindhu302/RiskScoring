@@ -1,0 +1,151 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CI CD Pipelines\\RiskScoringService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FE4ABA2D-8AB0-40DA-A4E7-5B65EBFA4BFA}|RiskScoringService\\RiskScoringService.csproj|d:\\ci cd pipelines\\riskscoringservice\\riskscoringservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE4ABA2D-8AB0-40DA-A4E7-5B65EBFA4BFA}|RiskScoringService\\RiskScoringService.csproj|solutionrelative:riskscoringservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE4ABA2D-8AB0-40DA-A4E7-5B65EBFA4BFA}|RiskScoringService\\RiskScoringService.csproj|d:\\ci cd pipelines\\riskscoringservice\\riskscoringservice\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{FE4ABA2D-8AB0-40DA-A4E7-5B65EBFA4BFA}|RiskScoringService\\RiskScoringService.csproj|solutionrelative:riskscoringservice\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{139910B2-3883-41F3-A777-6D0336F06D26}|RiskScoreServiceTests\\RiskScoreServiceTests.csproj|d:\\ci cd pipelines\\riskscoringservice\\riskscoreservicetests\\riskscoreservicetests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{139910B2-3883-41F3-A777-6D0336F06D26}|RiskScoreServiceTests\\RiskScoreServiceTests.csproj|solutionrelative:riskscoreservicetests\\riskscoreservicetests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{139910B2-3883-41F3-A777-6D0336F06D26}|RiskScoreServiceTests\\RiskScoreServiceTests.csproj|d:\\ci cd pipelines\\riskscoringservice\\riskscoreservicetests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{139910B2-3883-41F3-A777-6D0336F06D26}|RiskScoreServiceTests\\RiskScoreServiceTests.csproj|solutionrelative:riskscoreservicetests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE4ABA2D-8AB0-40DA-A4E7-5B65EBFA4BFA}|RiskScoringService\\RiskScoringService.csproj|d:\\ci cd pipelines\\riskscoringservice\\riskscoringservice\\services\\riskscoreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE4ABA2D-8AB0-40DA-A4E7-5B65EBFA4BFA}|RiskScoringService\\RiskScoringService.csproj|solutionrelative:riskscoringservice\\services\\riskscoreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE4ABA2D-8AB0-40DA-A4E7-5B65EBFA4BFA}|RiskScoringService\\RiskScoringService.csproj|d:\\ci cd pipelines\\riskscoringservice\\riskscoringservice\\models\\riskscore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE4ABA2D-8AB0-40DA-A4E7-5B65EBFA4BFA}|RiskScoringService\\RiskScoringService.csproj|solutionrelative:riskscoringservice\\models\\riskscore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE4ABA2D-8AB0-40DA-A4E7-5B65EBFA4BFA}|RiskScoringService\\RiskScoringService.csproj|d:\\ci cd pipelines\\riskscoringservice\\riskscoringservice\\controllers\\riskscorecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE4ABA2D-8AB0-40DA-A4E7-5B65EBFA4BFA}|RiskScoringService\\RiskScoringService.csproj|solutionrelative:riskscoringservice\\controllers\\riskscorecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RiskScoreServiceTests",
+              "DocumentMoniker": "D:\\CI CD Pipelines\\RiskScoringService\\RiskScoreServiceTests\\RiskScoreServiceTests.csproj",
+              "RelativeDocumentMoniker": "RiskScoreServiceTests\\RiskScoreServiceTests.csproj",
+              "ToolTip": "D:\\CI CD Pipelines\\RiskScoringService\\RiskScoreServiceTests\\RiskScoreServiceTests.csproj",
+              "RelativeToolTip": "RiskScoreServiceTests\\RiskScoreServiceTests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-26T06:34:23.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "D:\\CI CD Pipelines\\RiskScoringService\\RiskScoreServiceTests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "RiskScoreServiceTests\\UnitTest1.cs",
+              "ToolTip": "D:\\CI CD Pipelines\\RiskScoringService\\RiskScoreServiceTests\\UnitTest1.cs",
+              "RelativeToolTip": "RiskScoreServiceTests\\UnitTest1.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAswAoAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T06:32:51.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "D:\\CI CD Pipelines\\RiskScoringService\\RiskScoringService\\Dockerfile",
+              "RelativeDocumentMoniker": "RiskScoringService\\Dockerfile",
+              "ToolTip": "D:\\CI CD Pipelines\\RiskScoringService\\RiskScoringService\\Dockerfile",
+              "RelativeToolTip": "RiskScoringService\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-08-26T06:32:14.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CI CD Pipelines\\RiskScoringService\\RiskScoringService\\Program.cs",
+              "RelativeDocumentMoniker": "RiskScoringService\\Program.cs",
+              "ToolTip": "D:\\CI CD Pipelines\\RiskScoringService\\RiskScoringService\\Program.cs",
+              "RelativeToolTip": "RiskScoringService\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T06:31:57.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RiskScoreController.cs",
+              "DocumentMoniker": "D:\\CI CD Pipelines\\RiskScoringService\\RiskScoringService\\Controllers\\RiskScoreController.cs",
+              "RelativeDocumentMoniker": "RiskScoringService\\Controllers\\RiskScoreController.cs",
+              "ToolTip": "D:\\CI CD Pipelines\\RiskScoringService\\RiskScoringService\\Controllers\\RiskScoreController.cs",
+              "RelativeToolTip": "RiskScoringService\\Controllers\\RiskScoreController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T06:31:22.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RiskScoreService.cs",
+              "DocumentMoniker": "D:\\CI CD Pipelines\\RiskScoringService\\RiskScoringService\\Services\\RiskScoreService.cs",
+              "RelativeDocumentMoniker": "RiskScoringService\\Services\\RiskScoreService.cs",
+              "ToolTip": "D:\\CI CD Pipelines\\RiskScoringService\\RiskScoringService\\Services\\RiskScoreService.cs",
+              "RelativeToolTip": "RiskScoringService\\Services\\RiskScoreService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T06:30:22.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RiskScore.cs",
+              "DocumentMoniker": "D:\\CI CD Pipelines\\RiskScoringService\\RiskScoringService\\Models\\RiskScore.cs",
+              "RelativeDocumentMoniker": "RiskScoringService\\Models\\RiskScore.cs",
+              "ToolTip": "D:\\CI CD Pipelines\\RiskScoringService\\RiskScoringService\\Models\\RiskScore.cs",
+              "RelativeToolTip": "RiskScoringService\\Models\\RiskScore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T06:29:35.915Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
